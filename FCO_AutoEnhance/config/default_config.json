@@ -1,0 +1,48 @@
+{
+  "schema_version": 2,
+  "process_name": "fczf.exe",
+  "window_title_keyword": "FC ONLINE",
+  "save_debug_frames": false,
+  "min_confidence": 0.6,
+  "target": {
+    "player_name": "",
+    "current_grade": 1,
+    "target_grade": 5,
+    "min_ovr": 100,
+    "max_ovr": 125
+  },
+  "material": {
+    "min_ovr": 95,
+    "max_ovr": 108,
+    "slots_per_attempt": 5,
+    "min_boost_bars": 5,
+    "sort_by_ovr_asc": true
+  },
+  "stop": {
+    "max_attempts": 20,
+    "max_consecutive_failures": 5,
+    "stop_on_target_reached": true,
+    "stop_on_material_empty": true,
+    "delay_between_clicks_ms": 450,
+    "animation_wait_ms": 4500,
+    "max_idle_seconds": 120,
+    "max_capture_failures": 15,
+    "max_unknown_outcomes": 3
+  },
+  "capture": {
+    "mode": "auto",
+    "wgc_stale_seconds": 3.0,
+    "wgc_first_frame_timeout_s": 1.5,
+    "wgc_min_update_interval_ms": 100,
+    "minimized_policy": "report",
+    "preview_interval_ms": 250,
+    "analysis_interval_ms": 1500
+  },
+  "input": {
+    "confirm_timeout_s": 2.5,
+    "confirm_min_change": 0.01,
+    "max_unconfirmed": 2,
+    "jitter_ratio": 0.10
+  },
+  "roi_overrides": {}
+}

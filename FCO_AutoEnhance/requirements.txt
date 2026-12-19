@@ -1,0 +1,8 @@
+# Phiên bản đã dùng khi phát triển/kiểm thử; build Windows dùng Python 3.12 (64-bit).
+numpy==2.5.4
+opencv-python==5.0.0.93
+onnxruntime==1.31.0
+rapidocr-onnxruntime==1.4.4
+PySide6-Essentials==6.12.1
+mss==10.2.0
+windows-capture==2.0.1

@@ -1,0 +1,10 @@
+{
+  "ref_x": 498,
+  "ref_y": 66,
+  "ref_w": 1024,
+  "ref_h": 525,
+  "templates": [
+    "tabs_anchor_owned",
+    "tabs_anchor_bulk"
+  ]
+}
